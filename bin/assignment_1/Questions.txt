@@ -1,0 +1,67 @@
+JAVA ASSIGNMENT
+
+Topic: Java 2D Arrays and Collection Framework
+Part A: Java 2D Array Programming Questions
+
+1. Create a 3×3 array, take input from the user, and display the matrix.
+2. Print all elements of a 2D array using nested for loops.
+3. Find the sum of all elements in a 3×3 array.
+4. Count the total number of even and odd elements in a 2D array.
+5. Find the largest element in a 2D array.
+6. Find the smallest element in a 2D array.
+7. Print only the even numbers from a 2D array.
+8. Print only the odd numbers from a 2D array.
+9. Count the positive, negative, and zero elements in a 2D array.
+10. Calculate the average of all elements in a 2D array.
+11. Find the sum of each row in a 2D array.
+12. Find the sum of each column in a 2D array.
+13. Find the largest element in each row of a 2D array.
+14. Find the smallest element in each column of a 2D array.
+15. Search for a given element in a 2D array and display its row and column index.
+16. Count the elements divisible by both 3 and 5.
+17. Replace all negative numbers with zero.
+18. Print the matrix in reverse order.
+19. Copy one 2D array into another using nested loops.
+20. Count the frequency of a given number.
+21. Print the main diagonal elements of a square matrix.
+22. Print the secondary diagonal elements of a square matrix.
+23. Find the sum of the main and secondary diagonal elements.
+24. Check whether a matrix is an Identity Matrix.
+25. Find the transpose of a matrix.
+26. Check whether two matrices are equal.
+27. Swap the first row with the last row.
+28. Swap the first column with the last column.
+29. Find the transpose and print it in reverse order.
+30. Develop a Student Marks Management System using a 2D array.
+
+
+Part B: Java Collection Framework
+
+1. Difference between Iterator and ListIterator
+• Definition
+• Methods of Iterator
+• Methods of ListIterator
+• Comparison Table
+• Example Program
+
+2. Set Interface and Different Methods of Set
+• Introduction to Set
+• HashSet
+• LinkedHashSet
+• TreeSet
+• add(), remove(), contains(), size(), clear(), isEmpty(), iterator()
+
+3. Map Interface and Different Methods of Map
+• Introduction to Map
+• HashMap
+• LinkedHashMap
+• TreeMap
+• put(), get(), remove(), containsKey(), containsValue(), keySet(), values(), entrySet(), size(),
+clear()
+
+4. Difference between ArrayList and LinkedList
+• Definition
+• Features
+• Advantages and Disadvantages
+• Comparison Table
+• Example Program
